@@ -1,0 +1,10 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "main": "my-module.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "ISC"
+}
